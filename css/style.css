@@ -55,7 +55,7 @@
   --highlight-rgb: 255, 215, 120;
   --primary-ivory-colour: #e8e4d8;
   --body-copy-colour: rgba(255, 255, 255, 0.9);
-  --font-family: "inter", "Cormorant Garamond", "Playfair Display", "sans-serif";
+  --font-family: "Inter", "Cormorant Garamond", "Playfair Display", sans-serif;
   --fw-medium: 700;
   --fw-small: 500;
   --fw-large: 900;
@@ -3775,7 +3775,7 @@ body.light .craft-tags li {
 .category-project-copy h3 {
   text-align: start;
   text-decoration: none;
-  line-height: 1.7;
+  line-height: 1.25;
   margin-bottom: 0.6rem;
 }
 
@@ -5288,11 +5288,8 @@ JavaScript selects this shared class.
   text-align: center;
 }
 
-/* Vault intros: flush-left / ragged-right book setting. ~62ch keeps the
-   rag gentle (no long-short-long sawtooth), words never break or hyphenate,
-   and text-wrap: pretty plus the &nbsp; tying each paragraph's last two
-   words together in the HTML keep a lone word off the final line.
-   The Personal Vault hero intro above them shares the same setting. */
+/* Short vault introductions share the centered heading axis. Paragraphs
+   remain width-limited, with whole words and balanced line endings. */
 #personal-hero .notes-container p,
 #traditional-vault .traditional-intro p,
 #digital-vault .traditional-intro p,
@@ -5303,8 +5300,8 @@ JavaScript selects this shared class.
   hyphens: none;
   word-break: normal;
   overflow-wrap: normal;
-  text-wrap: pretty;
-  hanging-punctuation: first last;
+  text-wrap: balance;
+  hanging-punctuation: none;
   font-kerning: normal;
   font-variant-ligatures: common-ligatures;
 }
@@ -6745,4 +6742,29 @@ body.modal-open {
     line-height: 1;
     padding: 0 0.03em 0 0;
   }
+}
+
+/* Short title-block copy shares the heading axis. Long article, About,
+   Contact, and Mission paragraphs retain their dedicated reading settings. */
+.category-hero-shell > p,
+.archive-container > p,
+#motion-hero .notes-container > p {
+  max-width: 62ch;
+  margin-inline: auto;
+  text-align: center;
+  text-wrap: balance;
+  hanging-punctuation: none;
+}
+
+/* Keep title blocks and long words within narrow cards at text zoom. */
+.category-hero-shell,
+.category-project-copy,
+.archive-copy,
+.effects-card-info {
+  min-width: 0;
+}
+
+.category-project-copy :is(h3, p),
+.archive-copy :is(h2, p) {
+  overflow-wrap: break-word;
 }

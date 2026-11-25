@@ -43,6 +43,9 @@ body.light .antiquarium-eyebrow {
 }
 
 .antiquarium-subtitle {
+  text-align: center;
+  text-wrap: balance;
+  hanging-punctuation: none;
   max-width: 56ch;
   margin-inline: auto;
   color: var(--body-copy-colour);
