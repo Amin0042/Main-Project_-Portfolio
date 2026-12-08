@@ -6685,6 +6685,42 @@ body.modal-open {
   text-align: center;
 }
 
+/* <picture> wrappers (AVIF with a WebP fallback) stay out of the layout,
+   so the img inside is sized and framed exactly as a bare img would be. */
+.case-study-figure picture,
+.category-project-media picture {
+  display: contents;
+}
+
+/* A set of artworks shown together (the five horizontal banners): one
+   column at full measure, each with a small gilded caption. */
+.case-study .case-study-gallery {
+  display: grid;
+  gap: 1.75rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.case-study .case-study-gallery .case-study-figure {
+  margin: 0;
+}
+
+.case-study .case-study-gallery figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary-gold-colour);
+}
+
+/* Persian captions: spacing letters apart breaks the joins between
+   them, and the script has no capitals. */
+body.lang-fa .case-study .case-study-gallery figcaption {
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
 /* A landscape artwork on a category card (the Design Systems logo) keeps
    its own 3:2 shape instead of the square crop, so nothing is cut off. */
 .category-project-media img.is-landscape {

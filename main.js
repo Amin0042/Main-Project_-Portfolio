@@ -2296,6 +2296,14 @@ if (typeof document !== "undefined") {
     );
   }
 
+  // The page picks AVIF or WebP through <picture>. If this browser fell
+  // back to WebP, give the viewer the WebP original too, not the AVIF.
+  function useSupportedOriginal(image) {
+    if (image.dataset.fullFallback && !/\.avif(\?|$)/i.test(image.currentSrc)) {
+      image.dataset.full = image.dataset.fullFallback;
+    }
+  }
+
   caseStudyImages.forEach(function (image) {
     image.classList.add("previewable-image");
     image.tabIndex = 0;
@@ -2303,6 +2311,7 @@ if (typeof document !== "undefined") {
     labelCaseStudyImage(image);
 
     function prefetchFullImage() {
+      useSupportedOriginal(image);
       if (image.dataset.full && !image.dataset.prefetched) {
         image.dataset.prefetched = "true";
         new Image().src = image.dataset.full;
@@ -2312,11 +2321,13 @@ if (typeof document !== "undefined") {
     image.addEventListener("focus", prefetchFullImage);
 
     image.addEventListener("click", function () {
+      useSupportedOriginal(image);
       openImageModal(image);
     });
     image.addEventListener("keydown", function (event) {
       if (event.key === "Enter" || event.key === " ") {
         event.preventDefault();
+        useSupportedOriginal(image);
         openImageModal(image);
       }
     });

@@ -123,8 +123,13 @@
                     <a data-i18n="t.decbe415d8" href="/pages/golden-ages-of-iran.html" class="btn">Read More</a>
                 </div>
                 <div class="category-project-media">
-                    <img data-i18n-attr="alt:t.d547012159" class="is-landscape" src="../Assets/Webp/The Golden Ages of Iran/Master Logo 800.webp"
-                        alt="The Golden Ages of Iran master logo" width="800" height="530" decoding="async" />
+                    <picture>
+                        <source type="image/avif"
+                            srcset="../Assets/Webp/The%20Golden%20Ages%20of%20Iran/Master%20Logo%20700.avif 700w, ../Assets/Webp/The%20Golden%20Ages%20of%20Iran/Master%20Logo%201400.avif 1400w"
+                            sizes="(max-width: 750px) 90vw, 320px" />
+                        <img data-i18n-attr="alt:t.d547012159" class="is-landscape" src="../Assets/Webp/The Golden Ages of Iran/Master Logo 800.webp"
+                            alt="The Golden Ages of Iran master logo" width="800" height="530" decoding="async" />
+                    </picture>
                 </div>
             </article>
         </section>
