@@ -3681,10 +3681,10 @@ body.light .craft-tags li {
       no-repeat center center / cover;
 }
 
-.computer-graphics-image {
+.design-systems-image {
   background:
     linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.2)),
-    url("../Assets/Webp/WebP Background images/Webp version Of September 2026 Hero Images/Computer Graphics - Arg-e Bam.webp")
+    url("../Assets/Webp/WebP Background images/Webp version Of September 2026 Hero Images/Design Systems - Arg-e Bam.webp")
       no-repeat center center / cover;
 }
 
@@ -3708,7 +3708,7 @@ body.light .craft-tags li {
   margin: 0 auto;
 }
 
-/* Typography / Graphic Design / Motion Graphics / Computer Graphics —
+/* Typography / Graphic Design / Motion Graphics / Design Systems —
    the four Chronological Archive category pages — used to render each
    project as a flat `var(--secondary-black-colour)` panel with a
    transparent border: the one holdout still carrying the site's old

@@ -1655,7 +1655,7 @@ if (typeof document !== "undefined") {
     "/pages/motion-graphics.html",
     "/pages/bharat.html",
     "/pages/iran.html",
-    "/pages/computer-graphics.html",
+    "/pages/design-systems.html",
     "/pages/graphic-design.html",
     "/pages/Personl_Vault.html",
     "/pages/Inspiration_Vault.html",
@@ -2988,7 +2988,7 @@ if (typeof document !== "undefined") {
   // Same page-locator feature as the Notes page's Previous/1 2 3/Next
   // row (loadNotesMarkdownPosts above) — reused for the Chronological
   // Archive's four category pages (Typography/Graphic Design/Motion
-  // Graphics/Computer Graphics), one independent instance per page since
+  // Graphics/Design Systems), one independent instance per page since
   // each has its own `.category-projects` section. Lighter than the
   // Notes version: those posts are fetched from a JSON index and
   // rendered from Markdown per page; a category's projects are already
