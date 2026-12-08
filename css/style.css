@@ -6721,6 +6721,41 @@ body.lang-fa .case-study .case-study-gallery figcaption {
   text-transform: none;
 }
 
+/* The five long vertical strips stand side by side in historical order,
+   like a run of hanging banners. The row sizes itself from the width it
+   is given, not the screen: five across when each strip can be at least
+   about 90px wide, three over two below that, and two to a row in the
+   narrowest columns; a short last row is centred. */
+.case-study .case-study-gallery.case-study-strips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem 1rem;
+}
+
+.case-study .case-study-strips .case-study-figure {
+  width: clamp(
+    calc((100% - 4rem) / 5),
+    (520px - 100%) * 999,
+    clamp(calc((100% - 2rem) / 3), (290px - 100%) * 999, calc((100% - 1rem) / 2))
+  );
+}
+
+.case-study .case-study-strips .case-study-figure img {
+  border-radius: 8px;
+}
+
+.case-study .case-study-strips figcaption {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+}
+
+/* The 6:1 long horizontal strips are thin, so a smaller corner keeps
+   them from reading as pills, most of all on phones. */
+.case-study .case-study-long-strips .case-study-figure img {
+  border-radius: 6px;
+}
+
 /* A landscape artwork on a category card (the Design Systems logo) keeps
    its own 3:2 shape instead of the square crop, so nothing is cut off. */
 .category-project-media img.is-landscape {
