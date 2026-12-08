@@ -1656,6 +1656,7 @@ if (typeof document !== "undefined") {
     "/pages/bharat.html",
     "/pages/iran.html",
     "/pages/design-systems.html",
+    "/pages/golden-ages-of-iran.html",
     "/pages/graphic-design.html",
     "/pages/Personl_Vault.html",
     "/pages/Inspiration_Vault.html",
@@ -2279,6 +2280,50 @@ if (typeof document !== "undefined") {
     ) {
       closeNotesPanel();
     }
+  });
+
+  // Artwork on a project page (The Golden Ages of Iran): every image in a
+  // .case-study-figure opens in the same enlarged viewer as the carousel
+  // artworks, loading its data-full original.
+  const caseStudyImages = document.querySelectorAll(".case-study-figure img");
+
+  function labelCaseStudyImage(image) {
+    image.setAttribute(
+      "aria-label",
+      image.alt
+        ? tr(`Open enlarged view of ${image.alt}`, `نمایش بزرگ‌تر ${image.alt}`)
+        : tr("Open enlarged view of artwork", "نمایش بزرگ‌تر اثر"),
+    );
+  }
+
+  caseStudyImages.forEach(function (image) {
+    image.classList.add("previewable-image");
+    image.tabIndex = 0;
+    image.setAttribute("role", "button");
+    labelCaseStudyImage(image);
+
+    function prefetchFullImage() {
+      if (image.dataset.full && !image.dataset.prefetched) {
+        image.dataset.prefetched = "true";
+        new Image().src = image.dataset.full;
+      }
+    }
+    image.addEventListener("pointerenter", prefetchFullImage);
+    image.addEventListener("focus", prefetchFullImage);
+
+    image.addEventListener("click", function () {
+      openImageModal(image);
+    });
+    image.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openImageModal(image);
+      }
+    });
+  });
+
+  document.addEventListener("languagechange", function () {
+    caseStudyImages.forEach(labelCaseStudyImage);
   });
 
   const carousels = document.querySelectorAll(".carousel");
@@ -3039,6 +3084,11 @@ if (typeof document !== "undefined") {
       }
 
       const totalPages = Math.max(1, Math.ceil(projects.length / PAGE_SIZE));
+      // A single page needs no Previous/1/Next row (Design Systems has
+      // one project), so leave its cards as they are.
+      if (totalPages < 2) {
+        return;
+      }
       const pagination = document.createElement("div");
       pagination.className = "notes-pagination";
       section.insertAdjacentElement("afterend", pagination);
