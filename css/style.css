@@ -3,6 +3,95 @@
   margin: 0;
   box-sizing: border-box;
 }
+/* ---- Font fallbacks sized to the web fonts --------------------------
+   Until Inter, Cormorant Garamond and Vazirmatn arrive from Google Fonts,
+   text is drawn in a local system font. Those fonts are wider or narrower,
+   so lines used to rewrap and the page jumped when the web fonts swapped in
+   (Google counts that as layout shift). These faces resize the local fonts
+   to the web fonts' average width and line metrics, measured on the site's
+   own English and Persian copy, so the swap no longer moves anything. ---- */
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial"), local("ArialMT");
+  font-weight: 1 550;
+  size-adjust: 103.67%;
+  ascent-override: 93.47%;
+  descent-override: 23.25%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  font-weight: 551 650;
+  size-adjust: 98.77%;
+  ascent-override: 98.11%;
+  descent-override: 24.40%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial Bold"), local("Arial-BoldMT");
+  font-weight: 651 1000;
+  size-adjust: 100.07%;
+  ascent-override: 96.83%;
+  descent-override: 24.08%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Cormorant Fallback";
+  src: local("Times New Roman"), local("TimesNewRomanPSMT");
+  font-weight: 1 500;
+  size-adjust: 96.91%;
+  ascent-override: 95.35%;
+  descent-override: 29.62%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Cormorant Fallback";
+  src: local("Times New Roman Bold"), local("TimesNewRomanPS-BoldMT");
+  font-weight: 501 1000;
+  size-adjust: 92.24%;
+  ascent-override: 100.17%;
+  descent-override: 31.11%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Vazirmatn Fallback";
+  src: local("Segoe UI"), local("SegoeUI");
+  font-weight: 1 550;
+  size-adjust: 95.78%;
+  ascent-override: 107.02%;
+  descent-override: 56.07%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Vazirmatn Fallback";
+  src: local("Segoe UI Bold"), local("SegoeUI-Bold");
+  font-weight: 551 1000;
+  size-adjust: 97.69%;
+  ascent-override: 104.92%;
+  descent-override: 54.97%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Vazirmatn Fallback Tahoma";
+  src: local("Tahoma");
+  font-weight: 1 550;
+  size-adjust: 91.31%;
+  ascent-override: 112.25%;
+  descent-override: 58.81%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Vazirmatn Fallback Tahoma";
+  src: local("Tahoma Bold"), local("Tahoma-Bold");
+  font-weight: 551 1000;
+  size-adjust: 82.92%;
+  ascent-override: 123.61%;
+  descent-override: 64.76%;
+  line-gap-override: 0%;
+}
+
 :root {
   --bs-body-bg: #1a1a1d;
   --bs-body-color: #8f7a3e;
@@ -55,7 +144,7 @@
   --highlight-rgb: 255, 215, 120;
   --primary-ivory-colour: #e8e4d8;
   --body-copy-colour: rgba(255, 255, 255, 0.9);
-  --font-family: "Inter", "Cormorant Garamond", "Playfair Display", sans-serif;
+  --font-family: "Inter", "Inter Fallback", "Cormorant Garamond", "Playfair Display", sans-serif;
   --fw-medium: 700;
   --fw-small: 500;
   --fw-large: 900;
@@ -717,7 +806,7 @@ h4 {
      h4s). 700 keeps every size crisp on the dark gilded background
      while still reading as refined rather than blocky like the old
      Cinzel monumental caps did. */
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Cormorant Garamond", "Cormorant Fallback", serif;
   font-weight: var(--fw-medium);
   color: var(--primary-gold-colour);
   text-align: center;
@@ -733,6 +822,13 @@ h3 {
 }
 h4 {
   font-size: var(--h4-size);
+}
+/* Heading outline (SEO, Dec 2026): each page's title is its one <h1>, and
+   the headings under it moved up a level so the outline never skips one
+   (title > sections > parts; footer wordmark h2 > NAVIGATION/CONTACT h3).
+   The tags changed for meaning only; these rules keep the old sizes. */
+h1.page-title {
+  font-size: var(--h2-size);
 }
 
 a {
@@ -962,7 +1058,7 @@ a.btn:focus-visible {
 .lang-label {
   width: auto;
   height: auto;
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Cormorant Garamond", "Cormorant Fallback", serif;
   font-weight: 600;
   font-size: 0.95rem;
   line-height: 1;
@@ -970,7 +1066,7 @@ a.btn:focus-visible {
 }
 
 .lang-label-fa {
-  font-family: "Vazirmatn", sans-serif;
+  font-family: "Vazirmatn", "Vazirmatn Fallback", "Vazirmatn Fallback Tahoma", sans-serif;
   font-size: 1.15rem;
   opacity: 0;
   transform: scale(0.7);
@@ -996,12 +1092,12 @@ body.lang-fa p,
 body.lang-fa a,
 body.lang-fa li,
 body.lang-fa button {
-  font-family: "Vazirmatn", sans-serif;
+  font-family: "Vazirmatn", "Vazirmatn Fallback", "Vazirmatn Fallback Tahoma", sans-serif;
   letter-spacing: 0;
 }
 
 body.lang-fa .lang-label-en {
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Cormorant Garamond", "Cormorant Fallback", serif;
 }
 
 /* Persian script's tall ascenders and stacked dots need more leading
@@ -1326,7 +1422,7 @@ body.light .theme-icon-moon {
   gap: 0.7rem;
   margin-right: clamp(0.75rem, 1.4vw, 2rem);
   padding: 0.5rem 0.75rem;
-  font-family: "Inter", sans-serif;
+  font-family: "Inter", "Inter Fallback", sans-serif;
   font-size: clamp(1.1rem, 0.4vw + 1rem, 1.4rem);
   letter-spacing: 0.08em;
   line-height: 1.2;
@@ -1358,12 +1454,12 @@ body.light .theme-icon-moon {
 }
 
 .navbar-brand span {
-  /* Matches .footer-title h3 below it — that one is a bare <h3>, so it
+  /* Matches .footer-title h2 below it — that one is a bare <h2>, so it
      already inherits Cormorant Garamond from the sitewide h1–h4 rule;
      this one is a <span>, so it needs the same family/weight spelled
      out explicitly to read as the same wordmark in both places instead
      of the old plain-Inter sans-serif treatment. */
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Cormorant Garamond", "Cormorant Fallback", serif;
   font-weight: var(--fw-medium);
   color: var(--primary-gold-colour);
   letter-spacing: 0.09em;
@@ -1423,7 +1519,7 @@ body.light .theme-icon-moon {
   display: inline-flex;
   align-items: center;
   gap: 0.5em;
-  font-family: "Inter", sans-serif;
+  font-family: "Inter", "Inter Fallback", sans-serif;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.22em;
@@ -1529,7 +1625,7 @@ body.light .navbar-brand .brand-role {
 body.lang-fa .navbar-brand span,
 body.lang-fa .navbar-brand .brand-role,
 body.lang-fa .navbar-brand .brand-role span {
-  font-family: "Vazirmatn", sans-serif;
+  font-family: "Vazirmatn", "Vazirmatn Fallback", "Vazirmatn Fallback Tahoma", sans-serif;
   letter-spacing: 0;
   word-spacing: 0;
 }
@@ -1989,7 +2085,7 @@ body.light .logo-light {
   align-items: center;
   justify-content: center;
   min-height: 2.7rem;
-  font-family: "Inter", sans-serif;
+  font-family: "Inter", "Inter Fallback", sans-serif;
   text-transform: uppercase;
   font-size: clamp(0.92rem, 0.3vw + 0.82rem, 1.1rem);
   font-weight: 400;
@@ -2330,7 +2426,7 @@ body.light .nav-link[aria-current="page"] {
 .popup-container h2 {
   margin: 0 0 1.2rem;
   padding-right: 2.5rem;
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Cormorant Garamond", "Cormorant Fallback", serif;
   font-weight: 700;
   font-size: clamp(2rem, 3vw, 2.8rem);
   line-height: 1.2;
@@ -2354,7 +2450,7 @@ body.light .nav-link[aria-current="page"] {
   /* Stop wheel/touch scroll from chaining to the page once the text
      hits its top or bottom. */
   overscroll-behavior: contain;
-  font-family: "Inter", sans-serif;
+  font-family: "Inter", "Inter Fallback", sans-serif;
   font-size: var(--body-copy-font-size);
   line-height: 1.9;
   letter-spacing: 0.01em;
@@ -2386,7 +2482,7 @@ body.light .nav-link[aria-current="page"] {
    just as well as Cinzel's inscription-style one did. */
 .popup-container p:first-of-type::first-letter {
   float: left;
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Cormorant Garamond", "Cormorant Fallback", serif;
   font-weight: 700;
   font-size: 5.5rem;
   line-height: 0.78;
@@ -2748,7 +2844,7 @@ body.light .popup-container p::-webkit-scrollbar-thumb {
   border: 0;
   border-radius: 999px;
   background: none;
-  font-family: "Inter", sans-serif;
+  font-family: "Inter", "Inter Fallback", sans-serif;
   font-size: 0.75rem;
   font-weight: var(--fw-small);
   letter-spacing: 0.2em;
@@ -2918,7 +3014,7 @@ body.light .popup-container p::-webkit-scrollbar-thumb {
 .about-map-label {
   position: absolute;
   transform: translate(16px, -50%);
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Cormorant Garamond", "Cormorant Fallback", serif;
   font-weight: var(--fw-medium);
   font-size: clamp(0.95rem, 0.6vw + 0.8rem, 1.2rem);
   letter-spacing: 0.12em;
@@ -3008,6 +3104,7 @@ body.light .about-beam-motes circle {
   width: min(700px, 100%);
   max-width: 700px;
   padding-inline: 1.25rem;
+  h1,
   h2 {
     text-align: center !important;
   }
@@ -3111,6 +3208,9 @@ body.light .about-beam-motes circle {
   align-items: center;
   gap: 3rem;
 }
+.background-icon h3 {
+  font-size: var(--h4-size);
+}
 /* Influence in particular holds up to six separate paragraphs. The
    parent `.background-section` is a flex column with one large gap
    meant to separate icon / heading / body — reused directly between
@@ -3201,7 +3301,7 @@ body.light .about-beam-motes circle {
     inset 0 1px 0 rgba(var(--highlight-rgb), 0.32),
     inset 0 -10px 16px rgba(var(--ink-rgb), 0.32),
     0 8px 20px rgba(var(--ink-rgb), 0.3);
-  h4 {
+  h3 {
     margin: 0.5rem 0 0;
     font-size: clamp(1.45rem, 1.7vw, 1.75rem);
     line-height: 1.2;
@@ -3267,7 +3367,7 @@ body.light .craft-tags li {
   margin: 0 auto;
 }
 
-.archive-container h2 {
+.archive-container :is(h1, h2) {
   text-align: center;
 }
 
@@ -3772,7 +3872,8 @@ body.light .craft-tags li {
   text-align: start;
 }
 
-.category-project-copy h3 {
+.category-project-copy h2 {
+  font-size: var(--h3-size);
   text-align: start;
   text-decoration: none;
   line-height: 1.25;
@@ -3840,7 +3941,7 @@ body.light .craft-tags li {
   width: 50%;
 }
 
-.notes-container h2 {
+.notes-container :is(h1, h2) {
   text-align: center;
 }
 
@@ -3966,7 +4067,9 @@ body.light .craft-tags li {
 }
 
 .post-date {
+  display: block;
   margin: 0;
+  font-family: "Cormorant Garamond", "Cormorant Fallback", serif;
   text-align: start;
   text-transform: uppercase;
   white-space: nowrap;
@@ -4305,6 +4408,11 @@ body.light .post-date {
   font-weight: 700;
 }
 
+body.lang-fa .post-date {
+  font-family: "Vazirmatn", "Vazirmatn Fallback", "Vazirmatn Fallback Tahoma", sans-serif;
+  letter-spacing: 0;
+}
+
 body.light .notes-post .post-title {
   color: var(--primary-black-colour);
 }
@@ -4423,7 +4531,7 @@ body.light .notes-panel-close:hover {
   margin: 0 auto;
 }
 
-.contact-container h2 {
+.contact-container :is(h1, h2) {
   text-align: center;
 }
 
@@ -4971,8 +5079,8 @@ body.light .notes-panel-close:hover {
    phone where the grid is a single full-width column and there's no
    surrounding layout to give it context. Gives both the same title
    treatment the rest of the site already uses. */
-#handmade-vault h2,
-#cyborg-vault h2 {
+#handmade-vault :is(h1, h2),
+#cyborg-vault :is(h1, h2) {
   margin-bottom: 2.5rem;
 }
 
@@ -5718,7 +5826,7 @@ body.modal-open {
   /* The "January8th" wordmark now lives inside this same link as the
      logo marks (previously a separate sibling of the anchor, sharing
      .footer-title's own `gap: 0.75rem` for its spacing from the logo —
-     see the "clickable wordmark" note on .footer-title h3 below) — that
+     see the "clickable wordmark" note on .footer-title h2 below) — that
      gap needs to move here now that the logo images and the heading
      are flex children of the anchor itself, not of .footer-title. */
   gap: 0.75rem;
@@ -5726,7 +5834,8 @@ body.modal-open {
   padding: 0.4rem 0.7rem;
 }
 
-.footer-title h3 {
+.footer-title h2 {
+  font-size: var(--h3-size);
   margin: 0;
   /* The "January8th" wordmark sits inside the same <a href="/"> as the
      logo marks now (clickable, links home, same hit area) — stays
@@ -5753,9 +5862,10 @@ body.modal-open {
   height: 200px;
   width: 2px;
 }
-.footer-navigation h4,
-.footer-contact h4 {
+.footer-navigation h3,
+.footer-contact h3 {
   margin: 0 0 0.75rem;
+  font-size: var(--h4-size);
 }
 
 .footer-navigation ul,
@@ -6378,7 +6488,7 @@ body.modal-open {
     width: clamp(96px, 9vw, 132px);
   }
 
-  .background-icon h4 {
+  .background-icon h3 {
     margin: 0;
   }
 
@@ -6650,7 +6760,8 @@ body.modal-open {
   font-size: var(--body-copy-font-size);
   color: var(--body-copy-colour);
 }
-.case-study h3 {
+.case-study h2 {
+  font-size: var(--h3-size);
   margin-top: 2rem;
 }
 .case-study .case-study-media {
@@ -6800,8 +6911,8 @@ body.lang-fa .case-study .case-study-gallery figcaption {
   .post-date,
   .notes-panel-title,
   .notes-panel-content :is(h1, h2, h3, h4),
-  .category-project-copy h3,
-  .case-study .archive-detail-shell > h3 {
+  .category-project-copy h2,
+  .case-study .archive-detail-shell > h2 {
     text-align: center !important;
   }
 
@@ -6868,7 +6979,7 @@ body.lang-fa .case-study .case-study-gallery figcaption {
   min-width: 0;
 }
 
-.category-project-copy :is(h3, p),
+.category-project-copy :is(h2, p),
 .archive-copy :is(h2, p) {
   overflow-wrap: break-word;
 }

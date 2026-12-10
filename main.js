@@ -1,9 +1,12 @@
 
 const PERSIAN_DIGITS = "۰۱۲۳۴۵۶۷۸۹";
 
+// Digits become Persian only in running text. Tags and character references
+// keep their ASCII digits (an href or &#39; must not change), and so do Latin
+// codes such as DSN1688, MP4 or 4K, which read as written, not as "MP۴".
 function toPersianDigits(text) {
-  return String(text).replace(/[0-9]/g, function (digit) {
-    return PERSIAN_DIGITS[Number(digit)];
+  return String(text).replace(/<[^>]*>|&#?\w+;|[A-Za-z]+\d\w*|\d+[A-Za-z]\w*|[0-9]/g, function (match) {
+    return /^[0-9]$/.test(match) ? PERSIAN_DIGITS[Number(match)] : match;
   });
 }
 
@@ -1900,7 +1903,7 @@ if (typeof document !== "undefined") {
         return;
       }
 
-      const title = project.querySelector(".category-project-copy h3");
+      const title = project.querySelector(".category-project-copy h2");
 
       media.setAttribute("role", "link");
       media.setAttribute("tabindex", "0");
@@ -2159,7 +2162,10 @@ if (typeof document !== "undefined") {
   }
 
   function openImageModal(image) {
-    const imageTitle = image.alt || tr("Artwork preview", "پیش‌نمایش اثر");
+    // Artworks keep their short title in data-title and a fuller
+    // description in alt (for search engines and screen readers); the
+    // viewer's heading shows the title. Both follow the EN/پ switch.
+    const imageTitle = image.dataset.title || image.alt || tr("Artwork preview", "پیش‌نمایش اثر");
     // Labels are set on every open (not once in createImageModal) so
     // they follow the EN/پ switch.
     imageModal.dialog.setAttribute("aria-label", tr("Artwork preview", "پیش‌نمایش اثر"));
@@ -2173,7 +2179,7 @@ if (typeof document !== "undefined") {
     // Grids that load thumbnails keep the original in data-full, so the
     // popup always shows the full-resolution artwork.
     imageModal.image.src = image.dataset.full || image.currentSrc || image.src;
-    imageModal.image.alt = imageTitle;
+    imageModal.image.alt = image.alt || imageTitle;
     imageModal.title.textContent = imageTitle;
     imageModal.description.textContent = imageDescription;
     // Featured Artworks cards, every artwork on the Personal Vault page
@@ -2290,8 +2296,8 @@ if (typeof document !== "undefined") {
   function labelCaseStudyImage(image) {
     image.setAttribute(
       "aria-label",
-      image.alt
-        ? tr(`Open enlarged view of ${image.alt}`, `نمایش بزرگ‌تر ${image.alt}`)
+      image.dataset.title || image.alt
+        ? tr(`Open enlarged view of ${image.dataset.title || image.alt}`, `نمایش بزرگ‌تر ${image.dataset.title || image.alt}`)
         : tr("Open enlarged view of artwork", "نمایش بزرگ‌تر اثر"),
     );
   }
@@ -2433,13 +2439,13 @@ if (typeof document !== "undefined") {
       updateCarousel(true);
     });
 
-    // image.alt is itself swapped by the EN/پ switch (data-i18n-attr), so
+    // data-title / alt are themselves swapped by the EN/پ switch (data-i18n-attr), so
     // the label is rebuilt from it whenever the language changes.
     function labelPreviewImage(image) {
       image.setAttribute(
         "aria-label",
-        image.alt
-          ? tr(`Open enlarged view of ${image.alt}`, `نمایش بزرگ‌تر ${image.alt}`)
+        image.dataset.title || image.alt
+          ? tr(`Open enlarged view of ${image.dataset.title || image.alt}`, `نمایش بزرگ‌تر ${image.dataset.title || image.alt}`)
           : tr("Open enlarged view of artwork", "نمایش بزرگ‌تر اثر"),
       );
     }
@@ -2660,7 +2666,11 @@ if (typeof document !== "undefined") {
 
   function formatPostDate(value) {
     const fallback = value || "";
-    const parsed = new Date(value);
+    // A bare "2026-07-20" is read as midnight UTC, which is still the 19th
+    // anywhere west of Greenwich (Ottawa included), so every card showed
+    // the day before. A plain calendar date is built as a local date.
+    const day = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value || "");
+    const parsed = day ? new Date(Number(day[1]), Number(day[2]) - 1, Number(day[3])) : new Date(value);
 
     if (Number.isNaN(parsed.getTime())) {
       return fallback;
@@ -2690,10 +2700,10 @@ if (typeof document !== "undefined") {
 
     article.innerHTML = `
       <div class="post-img">
-        <h4 class="post-date">${formatPostDate(post.date)}</h4>
+        <time class="post-date" datetime="${post.date || ""}">${formatPostDate(post.date)}</time>
       </div>
       <div class="post-info">
-        <h3 class="post-title">${title}</h3>
+        <h2 class="post-title">${title}</h2>
         <p class="info-body">${post.summary || ""}</p>
         <button class="btn info-btn" type="button">${tr("Read More", "بیشتر بخوانید")}</button>
       </div>

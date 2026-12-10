@@ -1,0 +1,7 @@
+# january8th.ca
+# Everything public may be crawled.
+User-agent: *
+Allow: /
+Disallow: /tests/
+
+Sitemap: https://january8th.ca/sitemap.xml
