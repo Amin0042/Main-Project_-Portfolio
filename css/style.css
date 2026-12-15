@@ -3659,8 +3659,8 @@ body.light .craft-tags li {
   justify-content: center;
 }
 .archive-category-link img {
-  width: 70%;
-  max-width: 170px;
+  width: 76%;
+  max-width: 185px;
   aspect-ratio: 1 / 1;
   object-fit: contain;
   border: 0;
