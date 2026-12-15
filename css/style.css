@@ -6983,3 +6983,22 @@ body.lang-fa .case-study .case-study-gallery figcaption {
 .archive-copy :is(h2, p) {
   overflow-wrap: break-word;
 }
+
+/* Case studies: two tall images side by side (Creative Road Signs'
+   two sketch sheets), stacked again on phones. */
+.case-study .case-study-gallery.case-study-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 1.5rem;
+}
+
+/* Category cards: an image with width/height attributes (kept so the
+   page doesn't jump while it loads) would otherwise take the attribute
+   height and turn into a tall strip; auto lets aspect-ratio decide. */
+.category-project-media img {
+  height: auto;
+}
+@media (max-width: 750px) {
+  .case-study .case-study-gallery.case-study-pair {
+    grid-template-columns: 1fr;
+  }
+}
