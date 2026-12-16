@@ -2480,7 +2480,11 @@ body.light .nav-link[aria-current="page"] {
    Cinzel to Cormorant Garamond — at this size and weight Cormorant's
    own old-style capital "O" carries the illuminated-manuscript feel
    just as well as Cinzel's inscription-style one did. */
-.popup-container p:first-of-type::first-letter {
+/* English only (body:not(.lang-fa)): in Persian, any rule that targets
+   ::first-letter makes the browser set that letter apart, which cuts
+   it off from the rest of its joined word (سیمرغ became «س» + «یمرغ»),
+   even if the rule resets every style. So Persian gets no rule at all. */
+body:not(.lang-fa) .popup-container p:first-of-type::first-letter {
   float: left;
   font-family: "Cormorant Garamond", "Cormorant Fallback", serif;
   font-weight: 700;
@@ -2502,7 +2506,7 @@ body.light .nav-link[aria-current="page"] {
 }
 
 @media (max-width: 576px) {
-  .popup-container p:first-of-type::first-letter {
+  body:not(.lang-fa) .popup-container p:first-of-type::first-letter {
     font-size: 4rem;
     padding: 0.05em 0.1em 0 0;
   }
@@ -6941,7 +6945,7 @@ body.lang-fa .case-study .case-study-gallery figcaption {
      while the centred lines beside it drift, so on phones the gilded
      capital stands on the first line instead, at about two and a half
      times the text size. */
-  .drop-cap::first-letter {
+  body:not(.lang-fa) .drop-cap::first-letter {
     float: none;
     -webkit-initial-letter: normal;
     initial-letter: normal;
@@ -6951,7 +6955,7 @@ body.lang-fa .case-study .case-study-gallery figcaption {
   }
 
   /* Same for the Manifesto pop-up's illuminated capital. */
-  .popup-container p:first-of-type::first-letter {
+  body:not(.lang-fa) .popup-container p:first-of-type::first-letter {
     float: none;
     font-size: 2.5em;
     line-height: 1;
