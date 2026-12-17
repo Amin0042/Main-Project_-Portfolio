@@ -643,21 +643,50 @@ function initializeWordHoverEffect() {
 
     const fragment = document.createDocumentFragment();
 
+    // In a Persian (right-to-left) paragraph, a run of English words such as
+    // "Lowe's Creative Workshop" must stay in one span: as separate
+    // inline-blocks the browser lays them out right to left, so the run
+    // would read "Workshop Creative Lowe's".
+    const RTL = /[֐-ࣿיִ-﷿ﹰ-﻿]/;
+    const LATIN = /[A-Za-z0-9]/;
+    const rtlParagraph = RTL.test(text);
+    const isLatin = function (token) {
+      return LATIN.test(token) && !RTL.test(token);
+    };
+    let lastSpan = null;
+    let pendingSpace = "";
+
     text.split(/(\s+)/).forEach(function (token) {
       if (token === "") {
         return;
       }
 
       if (/^\s+$/.test(token)) {
-        fragment.appendChild(document.createTextNode(token));
+        pendingSpace = token;
         return;
+      }
+
+      if (rtlParagraph && lastSpan && isLatin(token) && isLatin(lastSpan.textContent)) {
+        lastSpan.textContent += pendingSpace + token;
+        pendingSpace = "";
+        return;
+      }
+
+      if (pendingSpace) {
+        fragment.appendChild(document.createTextNode(pendingSpace));
+        pendingSpace = "";
       }
 
       const span = document.createElement("span");
       span.className = "word";
       span.textContent = token;
       fragment.appendChild(span);
+      lastSpan = span;
     });
+
+    if (pendingSpace) {
+      fragment.appendChild(document.createTextNode(pendingSpace));
+    }
 
     p.textContent = "";
     p.appendChild(fragment);
