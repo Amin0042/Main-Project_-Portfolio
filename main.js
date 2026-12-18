@@ -3227,7 +3227,23 @@ if (typeof document !== "undefined") {
         }
 
         if (opts.scrollIntoView) {
-          section.scrollIntoView({ behavior: "smooth", block: "start" });
+          // The navbar is position:fixed, so scrolling the section itself to
+          // the top hid the first project's title under it. Land the new
+          // page's first project just below the navbar instead.
+          const firstShown =
+            projects.find(function (project) {
+              return project.style.display !== "none";
+            }) || section;
+          const navbar = document.querySelector(".navbar");
+          const navBottom = navbar
+            ? Math.max(0, navbar.getBoundingClientRect().bottom)
+            : 0;
+          const top =
+            firstShown.getBoundingClientRect().top +
+            window.scrollY -
+            navBottom -
+            24;
+          window.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
         }
       }
 
