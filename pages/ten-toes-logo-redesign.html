@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5ZTYEESHEG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag("js", new Date());
+        gtag("config", "G-5ZTYEESHEG");
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Fetch the main font files straight away, so text is drawn in its
+         real font from the first frame and nothing jumps when it arrives.
+         These are Google Fonts' current files: if Google updates a font,
+         copy the new latin/arabic URL from the css2 stylesheet. -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/inter/v21/UcCo3FwrK3iLTcviYwY.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2" />
+    <script>try{if(localStorage.getItem("january8th-lang")==="fa"){var l=document.createElement("link");l.rel="preload";l.as="font";l.type="font/woff2";l.crossOrigin="anonymous";l.href="https://fonts.gstatic.com/s/vazirmatn/v16/Dxxo8j6PP2D_kU2muijlGMWWMmk.woff2";document.head.appendChild(l)}}catch(e){}</script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400..700;1,400..600&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Vazirmatn:wght@100..900&display=swap"
+        rel="stylesheet" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <link rel="icon" type="image/svg+xml" href="../Assets/Icons/Red Corrected Favicon Lion Icon yellow color.svg" />
+    <title>Ten-Toes Logo Redesign | Graphic Design Case Study | January8th</title>
+    <meta name="application-name" content="January8th" />
+    <meta name="apple-mobile-web-app-title" content="January8th" />
+    <meta property="og:site_name" content="January8th" />
+    <meta name="description" content="A logo redesign for Ten Toes, an Ottawa coffee house: a footprint and a 1 that spell ten, from numbered pen sketches to a twenty-page branding guide." />
+    <meta name="author" content="Kave Amini Khanimani" />
+    <link rel="canonical" href="https://january8th.ca/pages/ten-toes-logo-redesign.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://january8th.ca/pages/ten-toes-logo-redesign.html" />
+    <meta property="og:title" content="Ten-Toes Cafe House: A Logo Redesign and Branding Guide" />
+    <meta property="og:description" content="A logo redesign for Ten Toes, an Ottawa coffee house: a footprint and a 1 that spell ten, from numbered pen sketches to a twenty-page branding guide." />
+    <meta property="og:image" content="https://january8th.ca/Assets/Social/og-ten-toes-logo-redesign.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The brown Ten-Toes Cafe House logo: a rounded bar and a footprint that together read as the number ten" />
+    <meta property="og:locale" content="en_CA" />
+    <meta name="twitter:card" content="summary_large_image" />
+</head>
+
+<body>
+  <script>
+    // Applies the saved light/dark preference synchronously, before the
+    // browser paints anything — main.js does the same thing but only
+    // loads at the very bottom of the page, so without this the door
+    // transition (and everything themed off body.light) would flash the
+    // wrong palette on every navigation before main.js caught up.
+    (function () {
+      try {
+        if (window.localStorage.getItem("january8th-theme") === "light") {
+          document.body.classList.add("light");
+        }
+      } catch (error) {
+        // Private browsing / disabled storage — default dark applies,
+        // same fallback main.js already uses.
+      }
+    })();
+  </script>
+    <header>
+        <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="/">
+                    <span class="brand-mark">
+                      <img class="icon logo-dark" src="../Assets/Icons/Yellow Lion logo of january8th website b&amp;w.svg" alt="">
+                      <img class="icon logo-light" src="../Assets/Icons/Lion logo of january8th website b&amp;w.svg" alt="">
+                      <!-- Unfurls downward from the navbar's lower border on hover/focus; decorative. -->
+                      <span class="brand-flag" aria-hidden="true">
+                        <span class="brand-flag-band brand-flag-band--sky"></span>
+                        <span class="brand-flag-band brand-flag-band--emblem"></span>
+                        <span class="brand-flag-band brand-flag-band--field"></span>
+                        <span class="brand-flag-band brand-flag-band--tail"></span>
+                      </span>
+                    </span>
+                    <span data-i18n="brand.name">January8th</span>
+                    <span class="brand-role" data-i18n="brand.role"><span>Born Twice ·</span> <span>A Witness Far From Home</span></span>
+                </a>
+
+                <button data-i18n-attr="aria-label:t.6c7195551d" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="/" data-i18n="nav.home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" data-i18n="nav.mission" href="/#mission">Mission</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="/pages/archive.html" data-i18n="nav.archive">Archive</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/pages/notes.html" data-i18n="nav.notes">Notes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/pages/antiquarium.html" data-i18n="nav.antiquarium">Antiquarium</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/pages/about.html" data-i18n="nav.about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/pages/contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section archive-detail-page case-study" id="ten-toes-logo-redesign">
+            <article class="archive-detail-shell">
+                <p data-i18n="t.67989ef1ac" class="archive-detail-label">Graphic Design &middot; Case&nbsp;Study</p>
+                <h1 data-i18n="t.9e532bb71a" class="page-title">Ten-Toes Cafe House&nbsp;&mdash; A Logo Redesign and Branding&nbsp;Guide</h1>
+
+                <figure class="case-study-figure">
+                    <picture>
+                        <source type="image/avif"
+                            srcset="../Assets/Webp/Ten%20Toes%20Logo/Final%20Logo%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Final%20Logo%201400.avif 1400w"
+                            sizes="(max-width: 750px) 92vw, 800px" />
+                        <img data-i18n-attr="alt:t.dc65456202;data-description:t.eda37923fe" src="../Assets/Webp/Ten Toes Logo/Final Logo 1400.webp"
+                            data-full="../Assets/Webp/Ten Toes Logo/Final Logo.avif"
+                            data-full-fallback="../Assets/Webp/Ten Toes Logo/Final Logo.webp"
+                            alt="The new Ten-Toes Cafe House logo in brown: a rounded upright bar and a footprint with five toes, together reading as the number ten, above the name in bold capitals"
+                            data-description="The final logo: a rounded bar for the “1” and a footprint for the “0”, its five toes trailing off as dots, in one colour, Pantone 181&nbsp;C."
+                            width="1400" height="1050" fetchpriority="high" decoding="async" />
+                    </picture>
+                </figure>
+
+                <h2 data-i18n="t.0b79795d3e">Introduction</h2>
+                <p data-i18n="t.ee8a6b5234" class="drop-cap">
+                    This is a logo redesign for Ten Toes, a small coffee house in Ottawa, that I made in Graphic Design 4 at Algonquin College, in the second semester of my second year. The brief asked us to find a really bad logo of a small Canadian business and explain why, and I chose Ten Toes. Over seven weeks I took it from research and pen sketches to two finished concepts, and the one we chose became Ten-Toes Cafe House: a brown footprint beside a rounded bar, which together spell the number ten. Later in the semester I built a twenty-page branding guide around&nbsp;it.
+                </p>
+                <ul class="case-study-meta">
+                    <li data-i18n="t.2a0e992129"><strong>Project type:</strong> Course project, Graphic Design 4 (DSN1539), Algonquin College, Winter&nbsp;2026</li>
+                    <li data-i18n="t.ac97151470"><strong>Role:</strong> Solo&nbsp;designer</li>
+                    <li data-i18n="t.b8a9873a00"><strong>Category:</strong> Logo design / brand identity / branding&nbsp;guide</li>
+                    <li data-i18n="t.bb68ba704f"><strong>Programs:</strong> Adobe Illustrator and&nbsp;InDesign</li>
+                    <li data-i18n="t.5488211400"><strong>Format:</strong> Twenty numbered sketches; black-and-white and colour rounds in Illustrator; two concepts, each in colour, black and reverse; a twenty-page branding guide with&nbsp;mockups</li>
+                </ul>
+
+                <h2 data-i18n="t.2899245ece">The Challenge</h2>
+                <p data-i18n="t.b54ebe35a3">
+                    The brief asked for the logo of a small business in Canada, not a national corporation, a sports team or a well-known company, whose logo we felt was really bad. Ten Toes’ logo was a cartoon hand in a grey circle, with “Stay Grounded” arched above it and “Ten Toes Coffee Co” in heavy type below. In my sales pitch I argued that it didn’t match the care the café puts into its service, or show it as the established Ottawa coffee house&nbsp;it&nbsp;is.
+                </p>
+                <p data-i18n="t.78074d1bcc">
+                    <strong>Constraints:</strong> two distinctly different logos, each in colour, using one to three Pantone solid spot colours with no tints, gradients or transparency; a 100% black version; a white version that works on black and on any solid colour; and reductions to one inch square in colour and in black. The instructor would open the Illustrator files to check that every colour was a correct Pantone Solid&nbsp;C, with no RGB or CMYK left in the&nbsp;logo.
+                </p>
+
+                <h2 data-i18n="t.34b6040038">The Process</h2>
+                <p data-i18n="t.91b20d9ee4">
+                    <strong>Sketching.</strong> After the research and the creative brief, I sketched in pen and numbered every idea. Almost all of them play on the name: a footprint folded into the number 10, toes rising like steam from a cup, a foot holding the word “Toes”. In review sessions with my professor and my sketching partner, we narrowed them to two directions, the footprint and the coffee&nbsp;cup.
+                </p>
+                <figure class="case-study-figure">
+                    <picture>
+                        <source type="image/avif"
+                            srcset="../Assets/Webp/Ten%20Toes%20Logo/Sketches%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Sketches%201400.avif 1400w"
+                            sizes="(max-width: 750px) 92vw, 800px" />
+                        <img data-i18n-attr="alt:t.27b7ad60d0;data-description:t.16a6f66523" src="../Assets/Webp/Ten Toes Logo/Sketches 1400.webp"
+                            data-full="../Assets/Webp/Ten Toes Logo/Sketches.avif"
+                            data-full-fallback="../Assets/Webp/Ten Toes Logo/Sketches.webp"
+                            alt="Four sheets of pen sketches, numbered one to twenty: the number 10 drawn with footprints, coffee cups with steam shaped like toes, and feet holding the words Ten Toes"
+                            data-description="Twenty numbered pen sketches, most of them finding the number ten in a footprint, the rest in a cup of coffee."
+                            width="1400" height="1855" loading="lazy" decoding="async" />
+                    </picture>
+                    <figcaption data-i18n="t.9d4c8f1ef9">Twenty numbered sketches</figcaption>
+                </figure>
+                <p data-i18n="t.dde4cc6e39">
+                    <strong>Going digital, then colour.</strong> In week four I rebuilt both directions in Illustrator, in black and white only, and tried the name in Futura PT Bold, Bebas Neue and Oswald: below the mark, beside it and arched around it. In week five colour came in, five Pantone solids from purple to brown, and the coffee cup gained a maple leaf rising as its&nbsp;steam.
+                </p>
+                <div class="case-study-gallery case-study-pair">
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Going%20Digital%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Going%20Digital%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.df4dbd92c1;data-description:t.3610645f31" src="../Assets/Webp/Ten Toes Logo/Going Digital 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Going Digital.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Going Digital.webp"
+                                alt="A board of black-and-white logo variations: the footprint and the number 10 in solid, outline and gradient versions, with the name set below, beside and in an arc, and three font samples"
+                                data-description="Week four: the footprint direction in black and white, with the name tried in Futura PT Bold, Bebas Neue and Oswald, below, beside and arched."
+                                width="1400" height="1082" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.d6f216552c">Week 4: black and white</figcaption>
+                    </figure>
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Colour%20Round%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Colour%20Round%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.d2112d241d;data-description:t.d298d80795" src="../Assets/Webp/Ten Toes Logo/Colour Round 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Colour Round.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Colour Round.webp"
+                                alt="A board of colour logo variations: footprint logos in brown, orange, green and purple, coffee-cup logos with a maple leaf as steam, reversed versions on black, and five Pantone swatches"
+                                data-description="Week five: both directions in colour, with the five Pantone solids I tested: 814&nbsp;C, 485&nbsp;C, 158&nbsp;C, 361&nbsp;C and 181&nbsp;C."
+                                width="1400" height="1082" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.c65dc6f66c">Week 5: colour</figcaption>
+                    </figure>
+                </div>
+                <p data-i18n="t.878413e398">
+                    <strong>Two concepts.</strong> I presented two distinct logos. The first is minimal and organic: the footprint and the bar make the number ten, the name is set in Futura PT Bold, and its brown, Pantone 181&nbsp;C, is the colour of coffee beans. The second is more traditional: a coffee cup whose steam becomes a maple leaf, to show a local Canadian café, in the playful Alphabet Soup typeface, in the red of the flag’s maple leaf, Pantone 485&nbsp;C, and the same&nbsp;brown.
+                </p>
+                <div class="case-study-gallery case-study-pair">
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Concept%20One%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Concept%20One%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.1c3fd895aa;data-description:t.bf429b7a84" src="../Assets/Webp/Ten Toes Logo/Concept One 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Concept One.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Concept One.webp"
+                                alt="Concept one: a purple footprint and bar forming the number 10 above the name in orange, with brown, black and reversed versions and three Pantone swatches"
+                                data-description="Concept one, the footprint and the ten: in colour, in brown, in black and reversed, with Pantone 158&nbsp;C, 814&nbsp;C and 181&nbsp;C."
+                                width="1400" height="1120" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.8e1526d7d2">Concept I: the footprint</figcaption>
+                    </figure>
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Concept%20Two%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Concept%20Two%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.2ba79de1b3;data-description:t.c055816a8f" src="../Assets/Webp/Ten Toes Logo/Concept Two 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Concept Two.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Concept Two.webp"
+                                alt="Concept two: a brown coffee cup with a red maple leaf rising as steam above the name, with black and reversed versions and two Pantone swatches"
+                                data-description="Concept two, the cup and the maple leaf: in colour, in black and reversed, with Pantone 181&nbsp;C and 485&nbsp;C."
+                                width="1400" height="1120" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.bf69e07c8a">Concept II: the maple cup</figcaption>
+                    </figure>
+                </div>
+
+                <h2 data-i18n="t.34e74b1c7f">The Solution</h2>
+                <p data-i18n="t.2db17077e4">
+                    My professor and I chose the first concept together, and it became Ten-Toes Cafe House. The mark is pared down to two shapes, a rounded bar for the “1” and a footprint for the “0”, its toes trailing off as dots, with the name in Futura PT Bold capitals beneath. It uses one colour, Pantone 181&nbsp;C, and works just as well in black and reversed in white. The idea behind its minimalism is the café itself: a welcoming place for everyone, and most of all for the young creative people who are its loyal&nbsp;customers.
+                </p>
+                <div class="case-study-gallery case-study-pair">
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Logo%20Colours%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Logo%20Colours%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.09bfb44c9d;data-description:t.8a3c3599a2" src="../Assets/Webp/Ten Toes Logo/Logo Colours 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Logo Colours.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Logo Colours.webp"
+                                alt="The final logo in colour, reversed in white on black, and in black, beside swatches for Pantone Hexachrome Black C and Pantone 181 C with their HEX and RGB values"
+                                data-description="The colour, reversed and black versions from the branding guide, with Pantone 181&nbsp;C and Pantone Hexachrome Black&nbsp;C. The “Reversed” label had a typo in the original guide; I corrected it here."
+                                width="1400" height="1120" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.bcf102e5de">Colour, reversed and black</figcaption>
+                    </figure>
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Alternate%20Logos%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Alternate%20Logos%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.012d2cd353;data-description:t.c243a94d2b" src="../Assets/Webp/Ten Toes Logo/Alternate Logos 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Alternate Logos.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Alternate Logos.webp"
+                                alt="The horizontal logo, with the mark beside the name, and the icon-only logo, the mark on its own, both in brown"
+                                data-description="The horizontal version for web banners and the icon-only version for profile pictures. The “Horizontal” label had a typo in the original guide; I corrected it here."
+                                width="1400" height="1120" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.71e564ca1d">Horizontal and icon only</figcaption>
+                    </figure>
+                </div>
+                <p data-i18n="t.71c38764b1">
+                    <strong>The branding guide.</strong> I then wrote the rules for using the logo in a twenty-page guide: how to reproduce the artwork, the colours in Pantone, HEX and RGB, which version goes on which background, a clear space measured with the mark itself, and the smallest sizes allowed: 0.51&nbsp;inch wide with the name, 0.26&nbsp;inch for the icon and 0.87&nbsp;inch for the horizontal version. It also covers social media icons and the favicon, stationery, signage and merchandise, photography and a watermark&nbsp;treatment.
+                </p>
+                <figure class="case-study-figure">
+                    <picture>
+                        <source type="image/avif"
+                            srcset="../Assets/Webp/Ten%20Toes%20Logo/Stationery%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Stationery%201400.avif 1400w"
+                            sizes="(max-width: 750px) 92vw, 800px" />
+                        <img data-i18n-attr="alt:t.a980e60c30;data-description:t.7fdd006de8" src="../Assets/Webp/Ten Toes Logo/Stationery 1400.webp"
+                            data-full="../Assets/Webp/Ten Toes Logo/Stationery.avif"
+                            data-full-fallback="../Assets/Webp/Ten Toes Logo/Stationery.webp"
+                            alt="The stationery set on a grey surface: a white letterhead with the logo, a brown envelope with white stripes, and two brown business cards, one with the manager’s details and one with the logo"
+                            data-description="The stationery: letterhead, envelope and a two-sided business card, with soft horizontal bars, eight on the front and twelve on the back, as the guide sets&nbsp;out."
+                            width="1400" height="1217" loading="lazy" decoding="async" />
+                    </picture>
+                    <figcaption data-i18n="t.7892370fbc">Letterhead, envelope and business cards</figcaption>
+                </figure>
+                <p data-i18n="t.79d77dcccc">
+                    <strong>Online and in the world.</strong> The guide ends with the logo at work: a website and a Facebook page, a shop sign, a cap, a T-shirt and a takeaway cup. The photographs are stock mockup templates; the logo and everything that carries it are my&nbsp;design.
+                </p>
+                <div class="case-study-gallery case-study-pair">
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Website%20Mockup%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Website%20Mockup%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.a84ca9aff4;data-description:t.7f62909762" src="../Assets/Webp/Ten Toes Logo/Website Mockup 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Website Mockup.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Website Mockup.webp"
+                                alt="A laptop showing the café’s website: a brown band with the logo in a circle at its centre, a few icons, and the café’s story in brown text"
+                                data-description="The website, with the logo set in a circle at the centre of a brown&nbsp;band."
+                                width="1400" height="935" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.4316fa0cb6">The website</figcaption>
+                    </figure>
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Facebook%20Mockup%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Facebook%20Mockup%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.5379f0e5f1;data-description:t.44165c35d7" src="../Assets/Webp/Ten Toes Logo/Facebook Mockup 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Facebook Mockup.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Facebook Mockup.webp"
+                                alt="A laptop on a grey sofa arm showing the café’s Facebook page, with the horizontal logo in the cover and the round logo as the profile picture"
+                                data-description="The Facebook page: a minimal cover with the horizontal logo, beside the round logo as the profile&nbsp;picture."
+                                width="1400" height="933" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.957ae4c1d6">The Facebook page</figcaption>
+                    </figure>
+                </div>
+                <div class="case-study-gallery case-study-pair">
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Cup%20Mockup%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Cup%20Mockup%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.2d3719783c;data-description:t.3ad9795f88" src="../Assets/Webp/Ten Toes Logo/Cup Mockup 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Cup Mockup.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Cup Mockup.webp"
+                                alt="A woman in a red sweater holding a white paper cup printed with the brown Ten-Toes Cafe House logo"
+                                data-description="The logo on a takeaway&nbsp;cup."
+                                width="1400" height="1589" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.f2ce80dff1">Takeaway cup</figcaption>
+                    </figure>
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Tshirt%20Mockup%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Tshirt%20Mockup%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.8d5da08dc1;data-description:t.f8cc0b09ad" src="../Assets/Webp/Ten Toes Logo/Tshirt Mockup 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Tshirt Mockup.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Tshirt Mockup.webp"
+                                alt="A man seen from behind in a white T-shirt with the Ten-Toes Cafe House logo printed large in dark brown"
+                                data-description="The logo on the back of a&nbsp;T-shirt."
+                                width="1400" height="1523" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.a19377ffbf">T-shirt</figcaption>
+                    </figure>
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Cap%20Mockup%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Cap%20Mockup%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.bdb1e55f1a;data-description:t.b3844bf4aa" src="../Assets/Webp/Ten Toes Logo/Cap Mockup 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Cap Mockup.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Cap Mockup.webp"
+                                alt="A white cap with the brown Ten-Toes Cafe House logo, resting on a round wooden stool"
+                                data-description="The logo on a cap, one of the promotional items in the&nbsp;guide."
+                                width="1400" height="933" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.88d53497f4">Cap</figcaption>
+                    </figure>
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Ten%20Toes%20Logo/Sign%20Mockup%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Sign%20Mockup%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.65a100bf69;data-description:t.5509562dcf" src="../Assets/Webp/Ten Toes Logo/Sign Mockup 1400.webp"
+                                data-full="../Assets/Webp/Ten Toes Logo/Sign Mockup.avif"
+                                data-full-fallback="../Assets/Webp/Ten Toes Logo/Sign Mockup.webp"
+                                alt="A round white shop sign with the brown Ten-Toes Cafe House logo, hanging from a stone wall in front of green trees"
+                                data-description="The logo on a round shop sign, meant to invite people&nbsp;in."
+                                width="1400" height="935" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.96064342c5">Shop sign</figcaption>
+                    </figure>
+                </div>
+
+                <h2 data-i18n="t.037a407f2b">The Outcome</h2>
+                <p data-i18n="t.5f71270328">
+                    Side by side, the change is plain: a busy badge with a slogan, a cartoon hand and two lines of heavy type has become a single brown mark that reads at a glance, holds up at a quarter of an inch, and still says the café’s name: ten&nbsp;toes.
+                </p>
+                <figure class="case-study-figure">
+                    <picture>
+                        <source type="image/avif"
+                            srcset="../Assets/Webp/Ten%20Toes%20Logo/Before%20and%20After%20700.avif 700w, ../Assets/Webp/Ten%20Toes%20Logo/Before%20and%20After%201400.avif 1400w"
+                            sizes="(max-width: 750px) 92vw, 800px" />
+                        <img data-i18n-attr="alt:t.eb0e8a4fc7;data-description:t.c4a41d34ea" src="../Assets/Webp/Ten Toes Logo/Before and After 1400.webp"
+                            data-full="../Assets/Webp/Ten Toes Logo/Before and After.avif"
+                            data-full-fallback="../Assets/Webp/Ten Toes Logo/Before and After.webp"
+                            alt="Before and after: the old Ten Toes Coffee Co logo, a cartoon hand in a grey circle under the arched words Stay Grounded, beside the new brown Ten-Toes Cafe House logo"
+                            data-description="The original logo, as shown in my presentation, beside the&nbsp;redesign."
+                            width="1400" height="725" loading="lazy" decoding="async" />
+                    </picture>
+                    <figcaption data-i18n="t.39efb51d2d">Before and after</figcaption>
+                </figure>
+
+                <h2 data-i18n="t.2d663cbf02">Reflection &amp; Learning</h2>
+                <p data-i18n="t.d9cee199f2">
+                    <strong>Skills I strengthened:</strong> taking a logo from numbered thumbnails to a full identity; building it in Pantone spot colours and checking that every version, colour, black and reversed, holds up; and writing rules clear enough for someone else to use the mark&nbsp;well.
+                </p>
+                <p data-i18n="t.1eb582baa9">
+                    <strong>What I’d do differently:</strong> I’d show the two concepts to the café’s own customers before settling on one, and proofread the guide’s labels as closely as its&nbsp;artwork.
+                </p>
+                <p data-i18n="t.8f46314e88">
+                    <strong>What I learned about myself:</strong> the moment I enjoy most is when a name turns into a picture, here, when a footprint became a&nbsp;zero.
+                </p>
+
+                <a data-i18n="t.f7fd2e446a" href="/pages/graphic-design.html" class="btn">Back to Graphic Design</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="section footer" id="footer">
+        <div class="footer">
+            <div class="footer-title">
+                <a href="/">
+                    <img class="logo-dark" src="../Assets/Icons/Yellow Lion logo of january8th website b&amp;w.svg" alt="">
+                    <img class="logo-light" src="../Assets/Icons/Lion logo of january8th website b&amp;w.svg" alt="">
+                    <h2 data-i18n="brand.name">January8th</h2>
+                </a>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="footer-navigation">
+                <h3 data-i18n="footer.navigation">NAVIGATION</h3>
+                <ul>
+                    <li><a href="/" data-i18n="nav.home">Home</a></li>
+                    <li><a data-i18n="nav.mission" href="/#mission">Mission</a></li>
+                    <li><a href="/pages/archive.html" data-i18n="nav.archive">Archive</a></li>
+                    <li><a href="/pages/notes.html" data-i18n="nav.notes">Notes</a></li>
+                    <li><a href="/pages/antiquarium.html" data-i18n="nav.antiquarium">Antiquarium</a></li>
+                    <li><a href="/pages/about.html" data-i18n="nav.about">About</a></li>
+                </ul>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="footer-contact">
+                <h3 data-i18n="footer.contact">CONTACT</h3>
+                <ul>
+                    <li><a href="https://www.instagram.com/january8thproject/" data-i18n="social.instagram">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/in/kave-amini-khanimani-10127b2b0/" data-i18n="social.linkedin">LinkedIn</a></li>
+                    <li><a href="https://www.youtube.com/@January8thProject" data-i18n="social.youtube">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="../translations-fa.js"></script>
+    <script src="../main.js"></script>
+</body>
+
+</html>
