@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5ZTYEESHEG"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag("js", new Date());
+        gtag("config", "G-5ZTYEESHEG");
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Fetch the main font files straight away, so text is drawn in its
+         real font from the first frame and nothing jumps when it arrives.
+         These are Google Fonts' current files: if Google updates a font,
+         copy the new latin/arabic URL from the css2 stylesheet. -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/inter/v21/UcCo3FwrK3iLTcviYwY.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2" />
+    <script>try{if(localStorage.getItem("january8th-lang")==="fa"){var l=document.createElement("link");l.rel="preload";l.as="font";l.type="font/woff2";l.crossOrigin="anonymous";l.href="https://fonts.gstatic.com/s/vazirmatn/v16/Dxxo8j6PP2D_kU2muijlGMWWMmk.woff2";document.head.appendChild(l)}}catch(e){}</script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400..700;1,400..600&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Vazirmatn:wght@100..900&display=swap"
+        rel="stylesheet" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <link rel="icon" type="image/svg+xml" href="../Assets/Icons/Red Corrected Favicon Lion Icon yellow color.svg" />
+    <title>Cadbury Packaging Redesign | Graphic Design Case Study | January8th</title>
+    <meta name="application-name" content="January8th" />
+    <meta name="apple-mobile-web-app-title" content="January8th" />
+    <meta property="og:site_name" content="January8th" />
+    <meta name="description" content="A Cadbury Dairy Milk packaging redesign: a recycled cardboard box that slides open like a matchbox, in four flavours, with a display holder." />
+    <meta name="author" content="Kave Amini Khanimani" />
+    <link rel="canonical" href="https://january8th.ca/pages/cadbury-packaging-redesign.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://january8th.ca/pages/cadbury-packaging-redesign.html" />
+    <meta property="og:title" content="Cadbury Dairy Milk: A Packaging Redesign in Recycled Cardboard" />
+    <meta property="og:description" content="A Cadbury Dairy Milk packaging redesign: a recycled cardboard box that slides open like a matchbox, in four flavours, with a display holder." />
+    <meta property="og:image" content="https://january8th.ca/Assets/Social/og-cadbury-packaging-redesign.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Purple Cadbury Dairy Milk boxes in recycled cardboard, with gold Spicy Flavored and Mint Flavored labels" />
+    <meta property="og:locale" content="en_CA" />
+    <meta name="twitter:card" content="summary_large_image" />
+</head>
+
+<body>
+  <script>
+    // Applies the saved light/dark preference synchronously, before the
+    // browser paints anything — main.js does the same thing but only
+    // loads at the very bottom of the page, so without this the door
+    // transition (and everything themed off body.light) would flash the
+    // wrong palette on every navigation before main.js caught up.
+    (function () {
+      try {
+        if (window.localStorage.getItem("january8th-theme") === "light") {
+          document.body.classList.add("light");
+        }
+      } catch (error) {
+        // Private browsing / disabled storage — default dark applies,
+        // same fallback main.js already uses.
+      }
+    })();
+  </script>
+    <header>
+        <nav class="navbar navbar-expand-xl">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="/">
+                    <span class="brand-mark">
+                      <img class="icon logo-dark" src="../Assets/Icons/Yellow Lion logo of january8th website b&amp;w.svg" alt="">
+                      <img class="icon logo-light" src="../Assets/Icons/Lion logo of january8th website b&amp;w.svg" alt="">
+                      <!-- Unfurls downward from the navbar's lower border on hover/focus; decorative. -->
+                      <span class="brand-flag" aria-hidden="true">
+                        <span class="brand-flag-band brand-flag-band--sky"></span>
+                        <span class="brand-flag-band brand-flag-band--emblem"></span>
+                        <span class="brand-flag-band brand-flag-band--field"></span>
+                        <span class="brand-flag-band brand-flag-band--tail"></span>
+                      </span>
+                    </span>
+                    <span data-i18n="brand.name">January8th</span>
+                    <span class="brand-role" data-i18n="brand.role"><span>Born Twice ·</span> <span>A Witness Far From Home</span></span>
+                </a>
+
+                <button data-i18n-attr="aria-label:t.6c7195551d" class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="/" data-i18n="nav.home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" data-i18n="nav.mission" href="/#mission">Mission</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="/pages/archive.html" data-i18n="nav.archive">Archive</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/pages/notes.html" data-i18n="nav.notes">Notes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/pages/antiquarium.html" data-i18n="nav.antiquarium">Antiquarium</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/pages/about.html" data-i18n="nav.about">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/pages/contact.html" data-i18n="nav.contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section archive-detail-page case-study" id="cadbury-packaging-redesign">
+            <article class="archive-detail-shell">
+                <p data-i18n="t.67989ef1ac" class="archive-detail-label">Graphic Design &middot; Case&nbsp;Study</p>
+                <h1 data-i18n="t.525e67c332" class="page-title">Cadbury Dairy Milk&nbsp;&mdash; A Packaging Redesign in Recycled Cardboard</h1>
+
+                <figure class="case-study-figure">
+                    <picture>
+                        <source type="image/avif"
+                            srcset="../Assets/Webp/Cadbury%20Packaging/Final%20Model%20700.avif 700w, ../Assets/Webp/Cadbury%20Packaging/Final%20Model%201400.avif 1400w"
+                            sizes="(max-width: 750px) 92vw, 800px" />
+                        <img data-i18n-attr="alt:t.56ab998087;data-description:t.b72c63ff9e" src="../Assets/Webp/Cadbury Packaging/Final Model 1400.webp"
+                            data-full="../Assets/Webp/Cadbury Packaging/Final Model.avif"
+                            data-full-fallback="../Assets/Webp/Cadbury Packaging/Final Model.webp"
+                            alt="The finished model: purple Cadbury Dairy Milk boxes in gold type, three standing with the Spicy Flavored box in front and a Mint Flavored box laid across them"
+                            data-description="The physical model of the new package: four boxes in Cadbury purple, each with the flavour name in gold script, the weight and the Dairy Milk name on the front."
+                            width="1400" height="1050" fetchpriority="high" decoding="async" />
+                    </picture>
+                </figure>
+
+                <h2 data-i18n="t.0b79795d3e">Introduction</h2>
+                <p data-i18n="t.26b985e043" class="drop-cap">
+                    This is a packaging redesign for Cadbury Dairy Milk that I made in Graphic Design 3 at Algonquin College, in the first semester of my second year. The brief asked for a package that is kinder to the planet, and I chose Cadbury myself. I replaced the plastic wrapper of its chocolate bar with a box of recycled cardboard that opens like a matchbox, in four flavours, with a slanted holder to display them. The structure, the dielines, the layout and the paper and physical models are my own; the logo and the purple are&nbsp;Cadbury’s.
+                </p>
+                <ul class="case-study-meta">
+                    <li data-i18n="t.593e0ee8a2"><strong>Project type:</strong> Course project, Graphic Design 3 (DSN1533), Algonquin College, Fall&nbsp;2025</li>
+                    <li data-i18n="t.ac97151470"><strong>Role:</strong> Solo&nbsp;designer</li>
+                    <li data-i18n="t.230eb93c9b"><strong>Category:</strong> Packaging design / structural design / sustainable&nbsp;materials</li>
+                    <li data-i18n="t.bb68ba704f"><strong>Programs:</strong> Adobe Illustrator and&nbsp;InDesign</li>
+                    <li data-i18n="t.268d85956d"><strong>Format:</strong> Four flavour boxes, each a sleeve with a slide-out tray; a display holder; a paper prototype and a physical&nbsp;model</li>
+                </ul>
+
+                <h2 data-i18n="t.2899245ece">The Challenge</h2>
+                <p data-i18n="t.f3af403f60">
+                    The brief began with a problem: our planet can’t keep up with what we consume, and packaging designers can help lighten the load. The new package had to do at least one of three things: use less packaging, use materials that are better for the environment, or be reusable. It had to be for one of four product lines (cosmetics, packaged food, small electronics or toys), ideally the worst packaging offender we could find, and the client wanted its own logo and colours kept&nbsp;as&nbsp;they&nbsp;were.
+                </p>
+                <p data-i18n="t.301e6a368a">
+                    <strong>Constraints:</strong> no change to the logo or the brand colours; a dieline of my own, drawn from scratch, since using a ready-made template was an automatic fail, set up in Illustrator with separate layers for the dieline, the artwork, the notes and the guides; a dieline for an extra paper element as well; all the information on the existing package, from the barcode and the weight to the ingredients; a mini paper prototype to check the maths and a full physical model; and an 8.5&nbsp;×&nbsp;11 PDF with a title page, a sales pitch and a page for each&nbsp;element.
+                </p>
+
+                <h2 data-i18n="t.34b6040038">The Process</h2>
+                <p data-i18n="t.62a5414ae4">
+                    <strong>Research.</strong> I began with the current package. Cadbury’s purple belongs to Cadbury alone, which is why no one mistakes it for another brand, and since 2020 the company has been refreshing its identity while respecting its heritage. I studied three competitors, Hershey’s, Nestlé and Mars, and the audience: Canadians aged 18 to 45, most of all 25-to-34-year-olds who grew up with the brand and treat chocolate as a small, affordable comfort. What Cadbury offers them is joy, generosity and warmth, and the feeling it leaves is nostalgia and&nbsp;togetherness.
+                </p>
+                <figure class="case-study-figure">
+                    <picture>
+                        <source type="image/avif"
+                            srcset="../Assets/Webp/Cadbury%20Packaging/Concept%20Sketches%20700.avif 700w, ../Assets/Webp/Cadbury%20Packaging/Concept%20Sketches%201400.avif 1400w"
+                            sizes="(max-width: 750px) 92vw, 800px" />
+                        <img data-i18n-attr="alt:t.abb5b3d65f;data-description:t.dcf485ca40" src="../Assets/Webp/Cadbury Packaging/Concept Sketches 1400.webp"
+                            data-full="../Assets/Webp/Cadbury Packaging/Concept Sketches.avif"
+                            data-full-fallback="../Assets/Webp/Cadbury Packaging/Concept Sketches.webp"
+                            alt="Six sketches of chocolate boxes: drawer boxes with slide-out trays, boxes with hinged lids and a carry box with a handle and a window"
+                            data-description="The six concepts I explored before choosing a structure, from drawer boxes with slide-out trays to boxes with hinged lids and a carry box with a handle."
+                            width="1400" height="1482" loading="lazy" decoding="async" />
+                    </picture>
+                    <figcaption data-i18n="t.56325d3b96">Six concepts for the box</figcaption>
+                </figure>
+                <p data-i18n="t.ffbceead51">
+                    <strong>The structure.</strong> From the six concepts I chose a box that works like a matchbox: the bar rests in a tray that slides out of a printed sleeve. Both are cut and folded from single sheets, and a third piece, a holder with slanted sides, stands four boxes on the shelf at an angle, the extra paper element the brief asked for. I worked out every measurement myself: the sleeve lies flat at 10 by 6.5 inches with a 3.5-inch front, and the holder is 10.5 by 3.5 inches with 7.2-inch slanted&nbsp;sides.
+                </p>
+                <figure class="case-study-figure">
+                    <picture>
+                        <source type="image/avif"
+                            srcset="../Assets/Webp/Cadbury%20Packaging/Structure%20Dielines%20700.avif 700w, ../Assets/Webp/Cadbury%20Packaging/Structure%20Dielines%201400.avif 1400w"
+                            sizes="(max-width: 750px) 92vw, 800px" />
+                        <img data-i18n-attr="alt:t.fc67350375;data-description:t.326fa3b50c" src="../Assets/Webp/Cadbury Packaging/Structure Dielines 1400.webp"
+                            data-full="../Assets/Webp/Cadbury Packaging/Structure Dielines.avif"
+                            data-full-fallback="../Assets/Webp/Cadbury Packaging/Structure Dielines.webp"
+                            alt="Three dielines with measurements on a beige page: the sleeve with the cocoa-pod emblem, the tray, and the holder with its slanted sides"
+                            data-description="The dielines from the presentation, with every measurement: the sleeve, the tray that slides inside it, and the slanted holder. Solid red lines are cuts and dashed lines are folds."
+                            width="1400" height="1120" loading="lazy" decoding="async" />
+                    </picture>
+                    <figcaption data-i18n="t.1be38ac01b">Dielines: sleeve, tray and holder</figcaption>
+                </figure>
+                <p data-i18n="t.ebab760a08">
+                    <strong>Testing it in paper.</strong> Before printing anything, I folded the pieces in plain white paper to check the maths, then built them again with the artwork printed on, to see the four boxes standing together in their&nbsp;holder.
+                </p>
+                <div class="case-study-gallery case-study-pair">
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Cadbury%20Packaging/Paper%20Prototype%20Plain%20700.avif 700w, ../Assets/Webp/Cadbury%20Packaging/Paper%20Prototype%20Plain%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.9f5849e3b9;data-description:t.8fb50e33cf" src="../Assets/Webp/Cadbury Packaging/Paper Prototype Plain 1400.webp"
+                                data-full="../Assets/Webp/Cadbury Packaging/Paper Prototype Plain.avif"
+                                data-full-fallback="../Assets/Webp/Cadbury Packaging/Paper Prototype Plain.webp"
+                                alt="The first paper prototype in plain white paper: a sleeve standing in the holder, the open tray, the sleeve on its own and the empty holder"
+                                data-description="The first paper prototype, folded in plain white paper to check the measurements of the sleeve, the tray and the holder."
+                                width="1400" height="1186" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.59e05669ce">Prototype I: plain paper</figcaption>
+                    </figure>
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Cadbury%20Packaging/Paper%20Prototype%20Printed%20700.avif 700w, ../Assets/Webp/Cadbury%20Packaging/Paper%20Prototype%20Printed%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.03bc6c9448;data-description:t.4f530de578" src="../Assets/Webp/Cadbury Packaging/Paper Prototype Printed 1400.webp"
+                                data-full="../Assets/Webp/Cadbury Packaging/Paper Prototype Printed.avif"
+                                data-full-fallback="../Assets/Webp/Cadbury Packaging/Paper Prototype Printed.webp"
+                                alt="The second paper prototype, printed in purple and gold: four boxes in the holder, a Mint box, the backs of the boxes with the barcode, and a Spicy and a Mint box together"
+                                data-description="The second paper prototype, printed with the artwork: the boxes standing in their holder, seen from the front, the side and the back."
+                                width="1400" height="1467" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.e522a9d31b">Prototype II: printed</figcaption>
+                    </figure>
+                </div>
+
+                <h2 data-i18n="t.34e74b1c7f">The Solution</h2>
+                <p data-i18n="t.1a02ab8146">
+                    The plastic wrapper becomes a box of recycled cardboard, and the bar slides out of it like a drawer. I kept the Cadbury purple and the brand’s logo, and gave the front a quieter, more minimal look: a line-drawn cocoa pod in a circle and the flavour name in gold Brush Script, a script I chose to link the brand’s heritage to its future. Each flavour, Mint, Caramel, Orange and Spicy, has its own small icon, and the back carries the barcode and the ingredients in English and&nbsp;French.
+                </p>
+                <figure class="case-study-figure">
+                    <picture>
+                        <source type="image/avif"
+                            srcset="../Assets/Webp/Cadbury%20Packaging/Flavour%20Sleeves%20700.avif 700w, ../Assets/Webp/Cadbury%20Packaging/Flavour%20Sleeves%201400.avif 1400w"
+                            sizes="(max-width: 750px) 92vw, 800px" />
+                        <img data-i18n-attr="alt:t.9ae3483afa;data-description:t.84e25c166d" src="../Assets/Webp/Cadbury Packaging/Flavour Sleeves 1400.webp"
+                            data-full="../Assets/Webp/Cadbury Packaging/Flavour Sleeves.avif"
+                            data-full-fallback="../Assets/Webp/Cadbury Packaging/Flavour Sleeves.webp"
+                            alt="The four flavour sleeves laid flat in purple and gold: Mint, Caramel, Orange and Spicy, each with the Cadbury logo, a cocoa pod, a flavour icon, a barcode and an ingredients panel"
+                            data-description="The four sleeves flat, as they would be printed: the front with the logo, the cocoa pod, the flavour, Dairy Milk and 200 g, and the back with the barcode and the ingredients."
+                            width="1400" height="964" loading="lazy" decoding="async" />
+                    </picture>
+                    <figcaption data-i18n="t.8b5b1bfecf">Four flavours: Mint, Caramel, Orange and Spicy</figcaption>
+                </figure>
+                <p data-i18n="t.d39ab5e919">
+                    <strong>Whose artwork.</strong> The Cadbury logo is the brand’s own, as the brief required. The cocoa pod and the flavour icons are not my drawings, and the calorie badge, the maple leaf and the ingredients text are stand-ins I found on the web so the boxes would read as a finished product; they are not Cadbury’s real information. My work is the structure, the dielines, the layout and the type, and the models I folded and&nbsp;built.
+                </p>
+                <div class="case-study-gallery case-study-pair">
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Cadbury%20Packaging/Holder%20Dieline%20700.avif 700w, ../Assets/Webp/Cadbury%20Packaging/Holder%20Dieline%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.83bf64ed82;data-description:t.1fc7d4c66d" src="../Assets/Webp/Cadbury Packaging/Holder Dieline 1400.webp"
+                                data-full="../Assets/Webp/Cadbury Packaging/Holder Dieline.avif"
+                                data-full-fallback="../Assets/Webp/Cadbury Packaging/Holder Dieline.webp"
+                                alt="The holder dieline printed in Cadbury purple, with every measurement and the Cadbury Dairy Milk logo on its front panel"
+                                data-description="The holder’s dieline with its artwork: purple all over, the Cadbury Dairy Milk logo on the front panel, and the measurements around it."
+                                width="1400" height="1120" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.b9145932e5">The holder, with its artwork</figcaption>
+                    </figure>
+                    <figure class="case-study-figure">
+                        <picture>
+                            <source type="image/avif"
+                                srcset="../Assets/Webp/Cadbury%20Packaging/Tray%20Dieline%20700.avif 700w, ../Assets/Webp/Cadbury%20Packaging/Tray%20Dieline%201400.avif 1400w"
+                                sizes="(max-width: 750px) 92vw, 400px" />
+                            <img data-i18n-attr="alt:t.3f9aa90ac5;data-description:t.90fd0cbf82" src="../Assets/Webp/Cadbury Packaging/Tray Dieline 1400.webp"
+                                data-full="../Assets/Webp/Cadbury Packaging/Tray Dieline.avif"
+                                data-full-fallback="../Assets/Webp/Cadbury Packaging/Tray Dieline.webp"
+                                alt="The tray dieline printed in Cadbury purple, with its measurements"
+                                data-description="The tray’s dieline with its artwork and measurements: the base of the drawer, with the flaps that fold up into its sides."
+                                width="1400" height="1120" loading="lazy" decoding="async" />
+                        </picture>
+                        <figcaption data-i18n="t.138cddcca1">The tray, with its artwork</figcaption>
+                    </figure>
+                </div>
+
+                <h2 data-i18n="t.037a407f2b">The Outcome</h2>
+                <p data-i18n="t.4a5f366fa3">
+                    The finished model came together from the same dielines: four printed boxes that slide open, standing in their holder. In the presentation, the old wrapper and the new box sat side by side on the title page, to show the change at a&nbsp;glance.
+                </p>
+                <figure class="case-study-figure">
+                    <picture>
+                        <source type="image/avif"
+                            srcset="../Assets/Webp/Cadbury%20Packaging/Before%20and%20After%20700.avif 700w, ../Assets/Webp/Cadbury%20Packaging/Before%20and%20After%201400.avif 1400w"
+                            sizes="(max-width: 750px) 92vw, 800px" />
+                        <img data-i18n-attr="alt:t.ba884ab3b4;data-description:t.4e28586417" src="../Assets/Webp/Cadbury Packaging/Before and After 1400.webp"
+                            data-full="../Assets/Webp/Cadbury Packaging/Before and After.avif"
+                            data-full-fallback="../Assets/Webp/Cadbury Packaging/Before and After.webp"
+                            alt="Before and after: the old Cadbury Dairy Milk Fruit and Nut bar in its plastic wrapper beside the new purple Mint Flavored box"
+                            data-description="The current package, a Fruit & Nut bar in a plastic wrapper, beside the new recycled cardboard box, as they appeared on the presentation’s title page."
+                            width="1400" height="1277" loading="lazy" decoding="async" />
+                    </picture>
+                    <figcaption data-i18n="t.9c6c5ee44f">Before and after: plastic wrapper to cardboard box</figcaption>
+                </figure>
+
+                <h2 data-i18n="t.2d663cbf02">Reflection &amp; Learning</h2>
+                <p data-i18n="t.3b236adb0a">
+                    <strong>Skills I strengthened:</strong> drawing dielines from my own measurements; thinking in three dimensions from a flat sheet; and testing an idea in paper before committing to the final&nbsp;print.
+                </p>
+                <p data-i18n="t.764f0bf267">
+                    <strong>What I’d do differently:</strong> I’d draw every illustration on the box myself, the cocoa pod and the flavour icons included, and source the real product information instead of&nbsp;stand-ins.
+                </p>
+                <p data-i18n="t.ff84aca898">
+                    <strong>What I learned about myself:</strong> folding the first plain paper box showed me how much I enjoy design that leaves the screen and becomes something you can hold, open and&nbsp;share.
+                </p>
+
+                <a data-i18n="t.f7fd2e446a" href="/pages/graphic-design.html" class="btn">Back to Graphic Design</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="section footer" id="footer">
+        <div class="footer">
+            <div class="footer-title">
+                <a href="/">
+                    <img class="logo-dark" src="../Assets/Icons/Yellow Lion logo of january8th website b&amp;w.svg" alt="">
+                    <img class="logo-light" src="../Assets/Icons/Lion logo of january8th website b&amp;w.svg" alt="">
+                    <h2 data-i18n="brand.name">January8th</h2>
+                </a>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="footer-navigation">
+                <h3 data-i18n="footer.navigation">NAVIGATION</h3>
+                <ul>
+                    <li><a href="/" data-i18n="nav.home">Home</a></li>
+                    <li><a data-i18n="nav.mission" href="/#mission">Mission</a></li>
+                    <li><a href="/pages/archive.html" data-i18n="nav.archive">Archive</a></li>
+                    <li><a href="/pages/notes.html" data-i18n="nav.notes">Notes</a></li>
+                    <li><a href="/pages/antiquarium.html" data-i18n="nav.antiquarium">Antiquarium</a></li>
+                    <li><a href="/pages/about.html" data-i18n="nav.about">About</a></li>
+                </ul>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="footer-contact">
+                <h3 data-i18n="footer.contact">CONTACT</h3>
+                <ul>
+                    <li><a href="https://www.instagram.com/january8thproject/" data-i18n="social.instagram">Instagram</a></li>
+                    <li><a href="https://www.linkedin.com/in/kave-amini-khanimani-10127b2b0/" data-i18n="social.linkedin">LinkedIn</a></li>
+                    <li><a href="https://www.youtube.com/@January8thProject" data-i18n="social.youtube">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="../translations-fa.js"></script>
+    <script src="../main.js"></script>
+</body>
+
+</html>

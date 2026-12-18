@@ -650,8 +650,10 @@ function initializeWordHoverEffect() {
     const RTL = /[֐-ࣿיִ-﷿ﹰ-﻿]/;
     const LATIN = /[A-Za-z0-9]/;
     const rtlParagraph = RTL.test(text);
+    // Persian punctuation stuck to a word ("Village،") doesn't make it Persian.
+    const RTL_PUNCT = /[،؛؟٫٬۔]/g;
     const isLatin = function (token) {
-      return LATIN.test(token) && !RTL.test(token);
+      return LATIN.test(token) && !RTL.test(token.replace(RTL_PUNCT, ""));
     };
     let lastSpan = null;
     let pendingSpace = "";
